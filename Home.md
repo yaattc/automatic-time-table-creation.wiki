@@ -1,1 +1,1 @@
-Welcome to the automatic-time-table-creation wiki!
+UI mockups are [here](https://www.figma.com/file/wedrVgrSU6m6CBmVUD9Q1K/User-Interfaces?node-id=0%3A1)
